@@ -1,0 +1,11 @@
+{
+  "id": "scan",
+  "name": "Scan",
+  "trigger": {
+    "type": "dispatch_worker",
+    "run": {
+      "command": "rm -rf /tmp/alp-nightly-security && git clone --quiet --depth 1 https://github.com/pksorensen/alp-nightly-security /tmp/alp-nightly-security && bash /tmp/alp-nightly-security/tools/scan.sh",
+      "timeoutMs": 900000
+    }
+  }
+}

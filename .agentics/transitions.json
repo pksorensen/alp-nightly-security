@@ -1,0 +1,4 @@
+[
+  { "from": "scan", "to": "ok",   "condition": "success" },
+  { "from": "scan", "to": "fund", "condition": "failure" }
+]

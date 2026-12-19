@@ -1,0 +1,14 @@
+{
+  "schedule": {
+    "name": "Sikkerhedsscanning hver nat",
+    "cadence": { "kind": "daily", "hour": 2, "minute": 17, "timeZone": "Europe/Copenhagen" },
+    "task": {
+      "title": "Sikkerhedsscanning {{date}}",
+      "description": "Natlig scanning af projektets repo: lækkede secrets (gitleaks, redigeret) og kendte sårbarheder i afhængigheder (osv-scanner). Rent ⇒ «Ren». Fund ⇒ «Fund» med resumé på kortet."
+    }
+  },
+  "createTask": {
+    "title": "Sikkerhedsscanning (manuel)",
+    "description": "Håndstartet scanning af projektets repo."
+  }
+}

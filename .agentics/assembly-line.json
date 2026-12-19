@@ -1,0 +1,9 @@
+{
+  "name": "Nightly Security Scan",
+  "description": "Scanner projektets repo hver nat for lækkede secrets (gitleaks) og sårbare afhængigheder (osv-scanner). Kodetrin uden LLM: en ren nat koster ingen tokens.",
+  "version": "0.1.0",
+  "marketplace": {
+    "slug": "nightly-security",
+    "tags": ["Security", "Secrets", "Dependencies"]
+  }
+}
